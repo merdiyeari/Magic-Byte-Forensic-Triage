@@ -1,0 +1,44 @@
+{
+    "scan_timestamp": "2026-12-08 14:53:46",
+    "target_directory": "sample_carved_files",
+    "total_files_analyzed": 4,
+    "spoofing_alerts": 1,
+    "files": [
+        {
+            "filename": "carved_001.bin",
+            "declared_extension": ".bin",
+            "detected_file_type": "PDF Document",
+            "header_hex_preview": "255044462D312E35",
+            "extension_spoofing_detected": false,
+            "size_bytes": 14,
+            "sha256": "e7a996765d5a131eff4f68989d75248a512bf473b1c17e8766888c9f7fbe8d9a"
+        },
+        {
+            "filename": "evidence_img.jpg",
+            "declared_extension": ".jpg",
+            "detected_file_type": "JPEG Image",
+            "header_hex_preview": "FFD8FFE000104A46",
+            "extension_spoofing_detected": false,
+            "size_bytes": 14,
+            "sha256": "2ef0d7048f4d160971ec606f1e19673705f58c7621500ac8bcd6281e12286a41"
+        },
+        {
+            "filename": "invoice_doc.pdf",
+            "declared_extension": ".pdf",
+            "detected_file_type": "Windows Executable (PE/EXE/DLL)",
+            "header_hex_preview": "4D5A900003000000",
+            "extension_spoofing_detected": true,
+            "size_bytes": 14,
+            "sha256": "aa28297aaf8306156db4f96c282b83b4cd80543e680aad6d424de88b22f8ec57"
+        },
+        {
+            "filename": "recovered_004.dat",
+            "declared_extension": ".dat",
+            "detected_file_type": "PNG Image",
+            "header_hex_preview": "89504E470D0A1A0A",
+            "extension_spoofing_detected": false,
+            "size_bytes": 16,
+            "sha256": "02a3e298f1533f62558c58e4c70edcab9af5a50d62d925fd5390942020fb0fb8"
+        }
+    ]
+}
